@@ -1,7 +1,7 @@
 import {BrowserRouter, Routes, Route, Link} from "react-router-dom"
 
 import Home from "./Home"
-import About form "./About"
+import About from "./About"
 
 
 export default function App(){
