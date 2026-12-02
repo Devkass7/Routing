@@ -1,24 +1,17 @@
-import {BrowserRouter, Routes, Route, Link} from "react-router-dom"
+const App = () => {
+  return (
+    <div>
+      <h1>Hello from the main page of the app!</h1>
+      <p>Here are some examples of links to other pages</p>
+      <nav>
+        <ul>
+          <li>
+            <a href="profile">Profile page</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  );
+};
 
-import Home from "./Home"
-import About from "./About"
-
-
-export default function App(){
-    
-    return (
-         <BrowserRouter>
-
-            <Link to= "/">Home</Link>
-            <Link to= "/about">About</Link>
-        
-         <Routes>
-            <Route path="/" element = {<Home />} />
-            <Route path="/about" element ={<About />} />
-             
-         </Routes>
-    </BrowserRouter>
-    )
-   
-   
-}
+export default App;
