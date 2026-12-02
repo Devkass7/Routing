@@ -1,5 +1,5 @@
-import {BrowserRouter, Routes, Route, Link} from "react-dom"
-import Home from "./Home"
+import {BrowserRouter, Routes, Route, Link} from "react-router"
+import Home from "./Home.jsx"
 
 export default function App(){
 
