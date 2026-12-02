@@ -6,7 +6,7 @@ const App = () => {
       <nav>
         <ul>
           <li>
-            <a href="profile">Profile page</a>
+            <Link to="profile" >Profile</Link>
           </li>
         </ul>
       </nav>
