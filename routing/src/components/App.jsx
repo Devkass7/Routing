@@ -1,3 +1,14 @@
+import {BrowserRouter, Routes, Route, Link} from "react-dom"
+
+
 export default function App(){
-    return <h1>hello</h1>
+
+    return (
+        <BrowserRouter>
+            <Routes>
+                <Route path="/" element = {<Home />}/>
+            </Routes>
+        </BrowserRouter>
+    )
+   
 }
